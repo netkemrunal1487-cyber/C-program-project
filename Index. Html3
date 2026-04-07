@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Simple Music Player</h3>
+
+<audio id="music" src="music.mp3"></audio>
+
+<button onclick="music.play()">Play</button>
+<button onclick="music.pause()">Pause</button>
+
+</body>
+</html>
