@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input id="c"><br>
+<button onclick="c.value+='7'">7</button>
+<button onclick="c.value+='8'">8</button>
+<button onclick="c.value+='9'">9</button>
+<button onclick="c.value+='*'">*</button>
+<button onclick="c.value=eval(c.value)">=</button>
+<button onclick="c.value=''">C</button>
+</body>
+</html>
